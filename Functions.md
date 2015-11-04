@@ -9,7 +9,7 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
     - User: !gif cute cats
     - Response: http://media.giphy.com/media/kvrvnB158J4fm/giphy.gif [Tags: cute,cats]`
 
-##### `!game <nameofgame>`
+##### `!game <nameofgame>` *More info below.*
   - Asks the room if anyone wants to play the specified game. Some abbreviations work. 
   - **Example:** 
     - User: !game gtao
@@ -46,7 +46,7 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
   - Pulls changes from your (or this) repo and restarts node.  
   - Does <strong>not</strong> work for Windows!
 
-##### `!meme memetype "text1" "text2"`
+##### `!meme memetype "text1" "text2"` *More info below.*
   - Returns a meme image. Notice the quotes around text, they are vitally important. 
   - **Example:**
     - User: !meme doge "DougleyBot knows lots of memes" "Much wow"
@@ -85,3 +85,49 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
   - **Example:** 
     - User: !join-server https://discord.gg/0cFoiR5QVh57Spqg`
     - Response: Successfully joined DougleyBot test server
+
+## Additional information
+
+### `!meme`
+`!meme` takes the 2 text lines given as arguments and makes a meme out of it.
+Currently, there is only support for a couple of predetermined memes, namely:
+
+| Meme type   | Corresponds to: | Imgflip link |
+| ------------- | ------------- | --------------|
+| brace  | Brace Yourselves X is Coming  | https://imgflip.com/meme/Brace-Yourselves-X-is-Coming
+| mostinteresting  | The Most Interesting Man In The World  | https://imgflip.com/meme/The-Most-Interesting-Man-In-The-World
+| fry  | Futurama Fry  | https://imgflip.com/meme/Futurama-Fry
+| yuno  | Y U No  | https://imgflip.com/meme/Y-U-No
+| success | Success Kid  | https://imgflip.com/meme/Success-Kid
+| allthethings  | X All The Y  | https://imgflip.com/meme/X-All-The-Y
+| doge  | Doge  | https://imgflip.com/meme/Doge
+| drevil  | Dr Evil Laser  | https://imgflip.com/meme/Dr-Evil-Laser
+| skeptical  | Skeptical Baby  | https://imgflip.com/meme/Skeptical-Baby
+| notime  | Aint Nobody Got Time For That  | https://imgflip.com/meme/Aint-Nobody-Got-Time-For-That
+| yodawg | Yo Dawg Heard You  | https://imgflip.com/meme/Yo-Dawg-Heard-You
+| ermahgerd | Ermahgerd Berks  | https://imgflip.com/meme/Ermahgerd-Berks
+| hipsterariel | Hipster Ariel  | https://imgflip.com/meme/Hipster-Ariel
+| imagination | Imagination Spongebob | https://imgflip.com/meme/Imagination-Spongebob
+| grumpycat  | Grumpy Cat  | https://imgflip.com/meme/Grumpy-Cat
+| morpheus  | Matrix Morpheus  | https://imgflip.com/meme/Matrix-Morpheus
+
+More memes are planned to be added later.
+
+### `!game`
+`!game` takes the argument given and treats it as a title of a video game.
+Once that's finished, DougleyBot will repeat it back to the channel where the command was registered with the added sentence: "@everyone Anyone up for..."
+As mentioned before, `!game` can treat some abbreviations as video game titles, namely:
+
+| Abbreviation   | Corresponds to: |
+| ------------- | ------------- |
+| cs  | Counter-Strike  |
+| hon  | Heroes of Newerth  |
+| hots  | Heroes of the Storm  |
+| sc2  | Starcraft II  |
+| warf | Warframe  |
+| gtao  | Grand Theft Auto: Online  |
+| gta  | Grand Theft Auto  |
+| lol | League of Legends  |
+| wow | World of Warcraft  |
+
+More abbreviations are planned to be added later. 
