@@ -5,7 +5,7 @@ If you plan on just using DougleyBot as a chatbot, and don't plan on using the f
 # File installation
 
 ## Setup
-1. Install Node (Version 0.12 works the best)
+1. Install Node (Version 0.12 works the best, but newer ones are fine.)
 2. Pull this repo
 3. Edit/Create auth.json
   - Enter the login details for the bot's Discord account. (Line 2 to 3)
