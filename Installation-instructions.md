@@ -7,9 +7,9 @@ If you plan on just using DougleyBot as a chatbot, and don't plan on using the f
 # File installation
 
 ## Setup
-1. Install Node (Version 0.12 works the best, but newer ones are fine.)
-2. Pull this repo
-3. Edit/Create auth.json
+1. Install Node. (Version 0.12 works the best, but newer ones are fine.)
+2. Pull this repo.
+3. Edit/Create auth.json, use the example provided.
   - Enter the login details for the bot's Discord account. (Line 2 to 3)
   - Create a Google API key <a href="https://console.developers.google.com">here,</a> don't forget to enable the YouTube Data API in the "API & auth" -> "APIs" menu. (Line 4)
   - Create a Imgflip acount for the bot, and enter the login details. (Line 5 to 6)
