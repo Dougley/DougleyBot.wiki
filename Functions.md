@@ -27,7 +27,8 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
     - User: !youtube Windows 10 review
     - Response: http://www.youtube.com/watch?v=xyvQaVUeu90
 
-##### `!wiki <query>` 
+##### `!wiki <query>`
+  - *This command has a cooldown of 10 seconds.* 
   - Returns the summary of the first search result on Wikipedia. 
   - **Example:** 
     - User: !wiki nvidia
@@ -42,7 +43,8 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
     - User: !say I'm a bot.
     - Response: I'm a bot.
 
-##### `!pullanddeploy` 
+##### `!pullanddeploy`
+  - *This command is admin only.*
   - Pulls changes from your (or this) repo and restarts node.  
   - Does <strong>not</strong> work for Windows!
 
@@ -63,15 +65,19 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
       price: $756.29
 
 ##### `!servers`
+  - *This command is admin only.*
   - Returns servers this bot is in.
 
 ##### `!channels`
+  - *This command is admin only.*
   - Returns channels this bot is in.
 
 ##### `!idle`
+  - *This command is admin only.*
   - Sets bot status to idle.
 
 ##### `!online`
+  - *This command is admin only.*
   - Sets bot status to online.
 
 ##### `!ping` 
