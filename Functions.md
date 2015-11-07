@@ -15,6 +15,11 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
     - User: !game gtao
     - Response: @everyone Anyone up for Grand Theft Auto: Online?
 
+#### `!killswitch`
+  - *This command is admin only.*
+
+
+
 ##### `!image <query>` 
   - Returns an image from Google. (*Note that there's* <strong>no</strong> *NSFW filter active*) 
   - **Example:** 
