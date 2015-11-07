@@ -116,6 +116,7 @@ Currently, there is only support for a couple of predetermined memes, namely:
 | imagination | Imagination Spongebob | https://imgflip.com/meme/Imagination-Spongebob
 | grumpycat  | Grumpy Cat  | https://imgflip.com/meme/Grumpy-Cat
 | morpheus  | Matrix Morpheus  | https://imgflip.com/meme/Matrix-Morpheus
+| 1stworldproblems | First World Problems | https://imgflip.com/meme/First-World-Problems
 
 More memes are planned to be added later.
 
@@ -130,10 +131,15 @@ As mentioned before, `!game` can treat some abbreviations as video game titles, 
 | hon  | Heroes of Newerth  |
 | hots  | Heroes of the Storm  |
 | sc2  | Starcraft II  |
-| warf | Warframe  |
+| wf | Warframe  |
 | gtao  | Grand Theft Auto: Online  |
 | gta  | Grand Theft Auto  |
 | lol | League of Legends  |
 | wow | World of Warcraft  |
+| tf2 | Team Fortress 2 |
+| p2 | Portal 2 |
+| civ | Civilization |
+| se | Space Engineers |
+| cod | Call of Duty |
 
 More abbreviations are planned to be added later. 
