@@ -15,10 +15,9 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
     - User: !game gtao
     - Response: @everyone Anyone up for Grand Theft Auto: Online?
 
-#### `!killswitch`
+##### `!killswitch`
   - *This command is admin only.*
-
-
+  - Kills **all** running instances of DougleyBot, without restarting.
 
 ##### `!image <query>` 
   - Returns an image from Google. (*Note that there's* <strong>no</strong> *NSFW filter active*) 
