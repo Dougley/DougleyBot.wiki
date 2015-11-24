@@ -5,6 +5,8 @@ If you plan on just using DougleyBot as a chatbot, and don't plan on using the f
 **Note** that `!pullanddeploy`, `!online` and `!idle` don't work on this instance.
 
 # File installation
+First, check if there are releases ready in the repo. 
+If there are none, or you want a different version (Like `experimental`.), download or clone the desired branch and continue reading.
 
 ## Setup
 1. Install Node. (Version 0.12 works the best, but newer ones are fine.)
