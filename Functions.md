@@ -145,6 +145,8 @@ As mentioned before, `!game` can treat some abbreviations as video game titles, 
 | civ | Civilization |
 | se | Space Engineers |
 | cod | Call of Duty |
+| db | Dirty Bomb |
+| rs | RuneScape |
 
 More abbreviations are planned to be added later. 
 
