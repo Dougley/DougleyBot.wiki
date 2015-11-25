@@ -15,6 +15,18 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
     - User: !game gtao
     - Response: @everyone Anyone up for Grand Theft Auto: Online?
 
+##### `!refresh`
+  - Refreshes the playing status from the bot to a different game.
+
+##### `!server-info`
+  - Returns some info about the server the command is issued in.
+
+##### `!devs`
+  - Prints the ID's from SteamingMutt and Mirrorbreak to the channel.
+
+##### `!status`
+  - Prints information about the bot, like uptime, to the channel.
+
 ##### `!killswitch`
   - *This command is admin only.*
   - Kills **all** running instances of DougleyBot, without restarting.
