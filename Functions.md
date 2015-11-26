@@ -19,6 +19,7 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
   - Refreshes the playing status from the bot to a different game.
 
 ##### `!server-info`
+  - *This command is admin only.*
   - Returns some info about the server the command is issued in.
 
 ##### `!devs`
