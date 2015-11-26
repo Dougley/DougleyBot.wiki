@@ -9,7 +9,7 @@ First, check if there are releases ready in the repo.
 If there are none, or you want a different version (Like `experimental`.), download or clone the desired branch and continue reading.
 
 ## Setup
-1. Install Node. (Version 0.12 works the best, but newer ones are fine.)
+1. Install Node. (The newest v4.x.x version is the best.)
 2. Pull this repo.
 3. Edit/Create auth.json, use the example provided.
   - Enter the login details for the bot's Discord account. (Line 2 to 3)
