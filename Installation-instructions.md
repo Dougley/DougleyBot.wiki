@@ -33,9 +33,9 @@ I'm assuming you're using Windows.
 3. Unzip the files to a convenient location.
 4. Edit the auth.json.example file to correspond to the details for the bot.
 5. Rename auth.json.example to auth.json
-(Optional) Edit discord_bot.js and change the admin_ids to users that you want to give administrative rights to.
-6. Open a command prompt. (Windows key + R, cmd.)
-7. Change the working directory to the path you've saved the files to. (cd C:\path\to\where\the\files\are)
-8. Run **npm install**.
-9. When that's finished, run **node discord_bot.js**.
-10. The bot should be online now! 
+6. (Optional) Edit discord_bot.js and change the admin_ids to users that you want to give administrative rights to.
+7. Open a command prompt. (Windows key + R, cmd.)
+8. Change the working directory to the path you've saved the files to. (cd C:\path\to\where\the\files\are)
+9. Run **npm install**.
+10. When that's finished, run **node discord_bot.js**.
+11. The bot should be online now! 
