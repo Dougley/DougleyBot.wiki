@@ -39,3 +39,5 @@ I'm assuming you're using Windows.
 9. Run **npm install**.
 10. When that's finished, run **node discord_bot.js**.
 11. The bot should be online now! 
+
+*Sidenote, if any modules aren't found while running the bot, they can be installed with `npm install -g <module-name>`*
