@@ -18,6 +18,14 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
 ##### `!refresh`
   - Refreshes the playing status from the bot to a different game.
 
+##### `!setgame`
+  - Sets the playing status to the given game ID.
+  - For game ID's, check at the Game ID page of the wiki.
+
+##### `!maintenance-mode`
+  - *This command is admin only.*
+  - Deactivates the command interpreter for a given amount of seconds.
+ 
 ##### `!server-info`
   - Returns some info about the server the command is issued in.
 
