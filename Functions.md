@@ -113,7 +113,7 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
 ##### `!join-server <bot-username> <instant-invite>`
   - Bot will join the requested server. 
   - **Example:** 
-    - User: !join-server https://discord.gg/0cFoiR5QVh57Spqg`
+    - User: !join-server @DougleyBot https://discord.gg/0cFoiR5QVh57Spqg`
     - Response: Successfully joined DougleyBot test server
 
 ## Additional information
