@@ -110,7 +110,7 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
     - User: !ping
     - Response: @User Pong!
 
-##### `!join-server <instant-invite>`
+##### `!join-server <bot-username> <instant-invite>`
   - Bot will join the requested server. 
   - **Example:** 
     - User: !join-server https://discord.gg/0cFoiR5QVh57Spqg`
