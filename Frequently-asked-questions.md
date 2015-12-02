@@ -14,6 +14,7 @@ That's because you didn't create a rss.json file, but if you don't want to use `
 
 ## Sometimes, when `!youtube` is executed, the bot returns a undefined URL!  
 That's because the first result on YouTube for the bot is a channel, and because a channel isn't a video, it can't output one.
+**Notice, this is fixed in version 1.2.3**
 
 ## Is the bot on your server really free to use?  
 Yes! It's completely free!  
