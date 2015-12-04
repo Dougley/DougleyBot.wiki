@@ -22,7 +22,7 @@ If there are none, or you want a different version (Like `experimental`.), downl
 
 `npm install`
 
-`node discord_bot.js`
+`node discord_bot.js --harmony`
 
 # Simplified walkthrough
 
@@ -37,7 +37,7 @@ I'm assuming you're using Windows.
 7. Open a command prompt. (Windows key + R, cmd.)
 8. Change the working directory to the path you've saved the files to. (cd C:\path\to\where\the\files\are)
 9. Run **npm install**.
-10. When that's finished, run **node discord_bot.js**.
+10. When that's finished, run **node discord_bot.js --harmony**.
 11. The bot should be online now! 
 
 *Sidenote, if any modules aren't found while running the bot, they can be installed with `npm install -g <module-name>`*
