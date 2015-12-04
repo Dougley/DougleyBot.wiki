@@ -5,7 +5,8 @@ Here are some quick facts,
 [![forthebadge](http://forthebadge.com/images/badges/designed-in-ms-paint.svg)](http://forthebadge.com)
 [![forthebadge](http://forthebadge.com/images/badges/compatibility-club-penguin.svg)](http://forthebadge.com)
 [![forthebadge](http://forthebadge.com/images/badges/built-by-developers.svg)](http://forthebadge.com)
-[![forthebadge](http://forthebadge.com/images/badges/uses-js.svg)](http://forthebadge.com)
+[![forthebadge](http://forthebadge.com/images/badges/uses-js.svg)](http://forthebadge.com)  
+Some of these are probably true, right?
 
 ## Description
 DougleyBot is a so-called "Ping-Pong bot" made for [Discord](http://discordapp.com/), and is based upon <a href="https://github.com/hydrabolt/discord.js/">discord.js</a>.
