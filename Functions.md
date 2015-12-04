@@ -18,6 +18,43 @@ Each of these commands correspond to a piece of code present in `discord_bot.js`
 ##### `!refresh`
   - Refreshes the playing status from the bot to a different game.
 
+##### `!leave`
+  - Asks the bot to leave the server wherein the command is issued.
+  - *This command can only be used by users with the "Manage server" permission in their role.*
+
+##### `!kappa`
+  - Sends a PNG image of the Twitch emote Kappa to the chat.
+
+##### `!yesno [yes/no]`
+  - Gets a appropriate gif.
+
+##### `!xkcd [comic number]`
+  - Gets a XKCD comic.
+
+##### `!advice`
+  - Gives great advice to the user.
+
+##### `!stroke <name> OR <first-name> <last-name>`
+  - Strokes someone's ego
+
+##### `!dice [number-of-dice]d[sides-of-dice]`
+  - Simulates a dice roll.
+
+##### `!imdb <movie-name>`
+  - Gets the IMDb info of a certain movie.
+
+##### `!fact`
+  - Returns a random fact.
+
+##### `!catfacts`
+  - Returns a random cat fact.
+
+##### `!yomomma`
+  - Gets a random Yo momma joke
+
+##### `!8ball <question>`
+  - Get instant advice about what to do.
+
 ##### `!setgame <game-id>`
   - Sets the playing status to the given game ID.
   - For game ID's, check at the Game ID page of the wiki.
