@@ -2,6 +2,6 @@
 
 If you want to contribute to DougleyBot's code, check of your modified code fixes any of the problems noted in the issues, or adds a enhancement noted in the todo from the readme.
 
-**IMPORTANT**, remember to version bump `package.json` and `README.md
+**IMPORTANT**, remember to version bump `package.json` and `README.md`
 
 This is a wiki page instead of a readme paragraph because reasons.
