@@ -1,7 +1,7 @@
 # Frequently asked questions
 
 ## Why can't I use restricted commands in my own instance?  
-That's because you didn't define your Discord ID as a admin, check the `discord_bot.js` file if your ID is defined as a admin.  
+That's because you didn't define your Discord ID as a admin, check the `config.json` file if your ID is defined as a admin.  
 
 ## Everytime `<enter command here>` is executed, I get a module not found error!  
 Did you run `npm install` in the bot directory? If yes, try to install the missing module via `npm install -g <module-name>`
