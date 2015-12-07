@@ -221,6 +221,6 @@ As mentioned before, `!game` can treat some abbreviations as video game titles, 
 More abbreviations are planned to be added later. 
 
 ### Admin restricted commands
-The admin restricted commands can only be used by users with a corresponding Discord ID, noted in `discord_bot.js`.
-The already running instance in the test server only has SteamingMutt as a admin.
-If no admins are defined when the bot starts (and the example ID is removed, making SteamingMutt a admin.), no admin restricted can be used by users, and the bot might crash when executing a restricted command.
+The admin restricted commands can only be used by users with a corresponding Discord ID, noted in `config.json`.
+The already running instance in the test server has SteamingMutt, Perpetucake and Mirrorbreak as admins.
+If no admins are defined when the bot starts (and the example ID's are removed), no admin restricted can be used by users, and the bot might crash when executing a restricted command.
