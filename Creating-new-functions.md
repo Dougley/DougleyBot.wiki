@@ -14,9 +14,9 @@ Creating new functions is fairly easily, just follow this example.
     }, 
 ```
 `<name-of-function>` = Enter the name you want your users to execute.  
-`<name_of_function_for_help>` = This is the name that will be printed into `!help`    
+`<name_of_function_for_help>` = This is the name that will be printed into `!help`       
 `<description>` = Enter a description for your command here, this will **not** be printed into `!help`  
-`<more_info>` = Enter even more information about the command here this **will** be printed into `!help`
+`<more_info>` = Enter even more information about the command here, this **will** be printed into `!help`   
 `<usage>` = If your command needs a suffix, describe it here, this will also be printed into `!help`   
 `<function>` = This is where you enter the code for the bot to execute, check the [wiki from Discord.js](http://discordjs.readthedocs.org/en/latest/) for all of the functions the bot can execute.    
 `adminOnly` = Set this to true if you want to restrict this command to administrators, if you don't want this, remove this variable.  
