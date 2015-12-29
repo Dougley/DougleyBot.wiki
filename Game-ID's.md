@@ -1,3 +1,5 @@
+### Notice: This is obsolete, Discord doesn't use Game ID's anymore.
+
 Notice: This does NOT reflect the current situation of Discord's game detection.
 
 The following are all the game id's for the !setgame command
